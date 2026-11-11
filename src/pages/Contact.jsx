@@ -1,15 +1,17 @@
+import { Link } from "react-router"
+
 function Contact() {
     return (
         <div className='font-mono'>
             <nav className='flex justify-between items-center'>
                 <div className='p-2'>Jason</div>
-                <ul className='flex justify-center items-center gap-2 p-2'>
-                    <li className='p-2'>Home</li>
-                    <li className='p-2'>About</li>
-                    <li className='p-2'>Contact</li>
-                </ul>
+                <div className='flex justify-center items-center gap-2 p-2'>
+                    <Link className="p-2" to="/">Home</Link>
+                    <Link className="p-2" to="/about">About</Link>
+                    <Link className="p-2" to="/contact">Contact</Link>
+                </div>
             </nav>
-            <section className='p-2'>
+            <section className='py-6 flex justify-center'>
                 <h1 className='text-6xl font-bold'>Contact</h1>
                 <form action="">
                     
