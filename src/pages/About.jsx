@@ -4,7 +4,7 @@ function About() {
     return (
         <div className='font-mono'>
             <nav className='flex justify-between items-center'>
-                <div className='p-2'>Jason</div>
+                <div className='p-4'>Jason</div>
                 <div className='flex justify-center items-center gap-2 p-2'>
                     <Link className="p-2" to="/">Home</Link>
                     <Link className="p-2" to="/about">About</Link>
@@ -15,7 +15,7 @@ function About() {
                 <h1 className='text-6xl font-bold'>About</h1>
                 <p></p>
             </section>
-            <footer className='flex justify-between p-2'>
+            <footer className='flex justify-between p-4'>
                 <div>Portfolio</div>
                 <div>2026</div>
             </footer>
